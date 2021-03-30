@@ -1,0 +1,1 @@
+we use https://github.com/ryul1206/multilingual-markdown this tool for markdown translation.
